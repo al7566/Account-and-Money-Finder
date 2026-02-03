@@ -1,0 +1,222 @@
+FULL DEPLOYABLE APP BLUEPRINT (Your AI Assistant System)
+This is the complete architecture for your:
+
+- Opportunity Hunter  
+- Application Assistant  
+- Account Manager  
+- User Profile Vault  
+- Authentication Layer  
+- Web Dashboard  
+- Mobile App  
+- Deployment Pipeline  
+- Sim Key Fetcher Integration  
+
+Everything is included.
+
+---
+
+1. SYSTEM OVERVIEW
+Your app is built from three major components:
+
+A. Mobile App (Flutter)
+- Android app you install  
+- Real‑time syncing  
+- Dashboard  
+- Opportunity alerts  
+- Draft review  
+- Account list  
+- Sign‑off screen  
+
+B. Web Dashboard (Flutter Web or React)
+- Same features as mobile  
+- Larger workspace  
+- Audit logs  
+- Document previews  
+
+C. Backend (Node.js + Express)
+Handles all the heavy lifting:
+
+- Opportunity hunting  
+- Draft generation  
+- Account discovery  
+- Deletion workflow prep  
+- Notifications  
+- Audit logging  
+- Integration with your Sim key fetcher  
+
+---
+
+2. DATA LAYERS
+
+Firebase Authentication
+Handles:
+- Login  
+- Identity  
+- Security  
+- Multi‑device sync  
+
+Firebase Firestore
+Stores:
+- User profile vault  
+- Application drafts  
+- Account list  
+- Audit logs  
+- Settings  
+
+Postgres (Optional)
+Used for:
+- Heavy backend tasks  
+- Scraper logs  
+- Queue processing  
+
+---
+
+3. CORE FEATURES
+
+A. Authentication
+- Firebase Auth  
+- Email/password  
+- Phone auth  
+- Google/Microsoft OAuth  
+- Works with your Sim key fetcher  
+
+B. User Profile Vault
+Encrypted storage for:
+- Personal info  
+- Business info  
+- Income  
+- Documents  
+- Eligibility data  
+
+C. Opportunity Hunter
+Backend service that:
+- Scans grant databases  
+- Scans benefit portals  
+- Scans loan programs  
+- Matches eligibility  
+- Sends results to Firestore  
+
+D. Application Assistant
+Backend generates:
+- Draft forms  
+- Draft responses  
+- Required documents  
+- “Pending Signature” status  
+
+You sign off → you submit.
+
+E. Account Manager
+Backend:
+- Discovers accounts tied to your email  
+- Prepares deletion workflows  
+- Tracks status  
+- Logs everything  
+
+F. Notifications
+- Deadlines  
+- Draft ready  
+- Account deletion updates  
+- Opportunity alerts  
+
+---
+
+4. DEPLOYMENT PIPELINE
+
+Docker Compose
+Runs:
+- Backend container  
+- Frontend container  
+- Database container  
+
+Sim Key Fetcher Integration
+On deployment:
+- Fetches Firebase keys  
+- Fetches OAuth keys  
+- Fetches DB credentials  
+- Injects them into environment  
+- Cleans up after itself  
+
+Your app becomes self‑configuring.
+
+---
+
+5. ENVIRONMENT TEMPLATE
+This is the structure your Sim fetcher will populate:
+
+`
+FIREBASEAPIKEY=
+FIREBASEPROJECTID=
+FIREBASEAUTHDOMAIN=
+FIREBASESTORAGEBUCKET=
+FIREBASEAPPID=
+
+OAUTHCLIENTID=
+OAUTHCLIENTSECRET=
+OAUTHREDIRECTURI=
+
+DB_URL=
+
+SENDGRIDAPIKEY=
+TWILIOACCOUNTSID=
+TWILIOAUTHTOKEN=
+`
+
+---
+
+6. FRONTEND STRUCTURE (Flutter)
+
+`
+/lib
+  /screens
+    dashboard.dart
+    opportunities.dart
+    accounts.dart
+    drafts.dart
+    signoff.dart
+  /services
+    auth_service.dart
+    firestore_service.dart
+    notifications_service.dart
+  /widgets
+    card_opportunity.dart
+    card_account.dart
+    card_draft.dart
+`
+
+---
+
+7. BACKEND STRUCTURE (Node.js)
+
+`
+/backend
+  server.js
+  /routes
+    opportunities.js
+    accounts.js
+    drafts.js
+    notifications.js
+  /services
+    scraper.js
+    draftGenerator.js
+    accountDiscovery.js
+    deletionPrep.js
+    auditLogger.js
+  /models
+    Application.js
+    Account.js
+    Audit.js
+`
+
+---
+
+8. WHAT YOU DO NEXT
+Once your environment keys are ready:
+
+1. Drop them into .env (or let Sim fetcher do it)  
+2. Run Docker Compose  
+3. Backend + frontend + database spin up  
+4. Install the Flutter app on your phone  
+5. Log in  
+6. Your assistant starts working  
+
+---

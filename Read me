@@ -1,0 +1,61 @@
+Your Full AI System — With All Added Features
+
+1. Authentication Layer
+- Firebase Authentication  
+- Supports email/password, phone, Google, Microsoft  
+- Works with your Sim key fetcher to inject API keys  
+- Keeps everything secure and centralized  
+
+This is the front door to your assistant.
+
+---
+
+2. User Profile Vault
+Stored in Firebase Firestore:
+
+- Personal info  
+- Business info  
+- Income details  
+- Documents  
+- Preferences  
+- Eligibility data  
+
+Encrypted and synced instantly across devices.
+
+---
+
+3. Application Draft Storage
+Your AI assistant will:
+
+- Generate drafts for grants, benefits, loans  
+- Save them in Firestore  
+- Mark them as “Pending Signature”  
+- Notify you when they’re ready  
+
+You sign off → you submit → you stay compliant.
+
+---
+
+4. Account List Storage
+The backend will:
+
+- Discover accounts tied to your email(s)  
+- Store them in Firestore  
+- Track deletion status  
+- Prepare deletion workflows  
+- Log everything for audit  
+
+You stay in control of final deletion.
+
+---
+
+5. Instant Syncing
+Flutter + Firebase gives you:
+
+- Real‑time updates  
+- No refresh needed  
+- Mobile + web always in sync  
+- Offline support 
+
+
+how much more everything is secure
